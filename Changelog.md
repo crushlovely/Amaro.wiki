@@ -1,3 +1,5 @@
+* 0.3.8 (14 Dec 2014): Removed the `.gitattributes` file that changed pbxproj file merge behavior. It was a good idea in theory, but in practice it just breaks things.
+
 * 0.3.7 (14 Dec 2014): Fixed an issue with Cocoapod version check ([#30](https://github.com/crushlovely/Amaro/issues/30))
 
 * 0.3.6 (15 Nov 2014)
