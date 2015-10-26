@@ -1,3 +1,15 @@
+* 1.0.0 (25 Oct. 2015)
+  * Now targets Xcode 7/iOS 8+
+  * Removed Pixate Freestyle SCSS support
+  * Switched to one size-class based storyboard, and a LaunchScreen xib
+  * Worked around Cocoapods removing Pods-Environment.h
+  * Remove some now-unneeded test coverage cruft
+  * Removed Crashlytics support -- it became Fabric and got even more complicated/ridiculous
+  * Updated to CocoaLumberjack 2
+  * Fixed issue with PyObjC in Yosemite/El Capitan
+  * Fancy new spinner in tiramisu
+  * Switched to embedded xcconfigs, with a script to update them. Removed git submodule stuff from tiramisu
+
 * 0.3.8 (14 Dec 2014): Removed the `.gitattributes` file that changed pbxproj file merge behavior. It was a good idea in theory, but in practice it just breaks things.
 
 * 0.3.7 (14 Dec 2014): Fixed an issue with Cocoapod version check ([#30](https://github.com/crushlovely/Amaro/issues/30))
